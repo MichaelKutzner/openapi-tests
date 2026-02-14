@@ -1,5 +1,12 @@
-@main def hello(): Unit =
-  println("Hello world!")
-  println(msg)
+import org.openapitools.client.model.A
 
-def msg = "I was compiled by Scala 3. :)"
+@main def hello(): Unit =
+  val minimal = A(id = 1, requiredString = "A")
+  val full = A(
+    id = 2,
+    requiredString = "B",
+    stringWithDefault = Some("BB"),
+    stringWithoutDefault = Some("CCC"),
+  )
+  println(s"Minimal A: ${minimal}")
+  println(s"Full A: ${full}")
