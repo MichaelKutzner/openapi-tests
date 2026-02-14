@@ -1,0 +1,5 @@
+apiPackage: "org.openapitools.client.motis.api"
+generatorName: "cpp-ue4"
+outputDir : "cpp-client"
+additionalProperties:
+

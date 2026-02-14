@@ -1,0 +1,14 @@
+.openapi-generator-ignore
+OpenAPI.Build.cs
+Private/OpenAPIA.cpp
+Private/OpenAPIBaseModel.cpp
+Private/OpenAPIHelpers.cpp
+Private/OpenAPIModule.cpp
+Private/OpenAPIModule.h
+Public/OpenAPIA.h
+Public/OpenAPIBaseModel.h
+Public/OpenAPIHelpers.h
+org.openapitools.client.motis.api/Private/OpenAPIDefaultApi.cpp
+org.openapitools.client.motis.api/Private/OpenAPIDefaultApiOperations.cpp
+org.openapitools.client.motis.api/Public/OpenAPIDefaultApi.h
+org.openapitools.client.motis.api/Public/OpenAPIDefaultApiOperations.h
